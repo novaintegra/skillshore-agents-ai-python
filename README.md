@@ -1,6 +1,6 @@
 # AI Agents with Python, from scratch
 
-> 🎬 You can find the course videos at [Skillshore.co](https://skillshore.co).
+> 🎬 You can find the videos of the course at [Skillshore.co](https://skillshore.co/en/courses).
 
 Exercises for the **AI Agents with Python** video series from [Skillshore](https://skillshore.co), by NOVAINTEGRA. (Spanish version: [skillshore-agentes-ia-python](https://github.com/novaintegra/skillshore-agentes-ia-python).)
 
