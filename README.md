@@ -1,5 +1,7 @@
 # AI Agents with Python, from scratch
 
+> 🎬 You can find the course videos at [Skillshore.co](https://skillshore.co).
+
 Exercises for the **AI Agents with Python** video series from [Skillshore](https://skillshore.co), by NOVAINTEGRA. (Spanish version: [skillshore-agentes-ia-python](https://github.com/novaintegra/skillshore-agentes-ia-python).)
 
 Step by step, with Python in VS Code, you build a coffee shop's order assistant. Each video adds one capability to the same project, and every folder in this repository can be run on its own.
